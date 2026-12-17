@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "aguarealista",
+  "version": "${version}",
+  "name": "Agua Realista",
+  "description": "Salpicaduras, cascadas con neblina, corrientes y estelas con particulas para que el agua se vea mucho mas real.",
+  "authors": ["Tu nombre"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.aguarealista.AguaRealistaClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
